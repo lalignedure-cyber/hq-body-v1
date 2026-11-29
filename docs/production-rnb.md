@@ -1,5 +1,9 @@
 # Produire une maquette rap et R&B avec Suno et Udio
 
+## Direction de la session
+
+Le producteur dirige la session et choisit le studio. FATIMA prépare les prises originales et les paroles, puis montre la session selon ses consignes. Le [skill Vox Studio](../skills/vox-studio/SKILL.md) décrit cette préparation et la remise des commandes. Si Udio est le studio choisi pour composer le beat, y commencer avec les prises du producteur et les paroles personnalisées.
+
 ## 1. Préparer le morceau dans Suno
 
 En mode **Custom**, placer le texte dans **Lyrics** et la direction musicale dans **Styles**. Si les paroles sont validées, conserver chaque mot, les reprises et leur ordre. Si le texte est encore en écriture, utiliser Suno pour explorer les paroles, la structure et les idées mélodiques. Importer la prise de référence quand une mélodie particulière doit guider le refrain.
